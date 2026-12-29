@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 16" width="20" height="16" shape-rendering="crispEdges">
+  <title>Arcade controller</title>
+  <path fill="#492f59" d="M3 2h5v1h4V2h5v1h1v2h1v3h1v6h-1v1h-4v-1h-1v-1h-1v-1H7v1H6v1H5v1H1v-1H0V8h1V5h1V3h1z"/>
+  <path fill="#9b84ed" d="M3 4h14v2h1v3h1v4h-4v-1h-1v-1H6v1H5v1H1V9h1V6h1z"/>
+  <path fill="#e5d9ff" d="M3 4h14v2h1v4H2V6h1z"/>
+  <path fill="#33204e" d="M4 5h2v1h1v2H6v1H4V8H3V6h1z"/>
+  <path fill="#f65c6c" d="M15 5h2v2h-2z"/>
+  <path fill="#1a948d" d="M12 7h2v2h-2z"/>
+</svg>

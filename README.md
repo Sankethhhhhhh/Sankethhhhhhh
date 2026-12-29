@@ -60,6 +60,10 @@
   <img src="./assets/web.svg" width="398" alt="React, TypeScript, FastAPI, PostgreSQL, Docker">
 </p>
 
-<p align="center"><a href="https://github.com/Sankethhhhhhh?tab=repositories">All repositories ↗</a> · <a href="mailto:sanketh0731@gmail.com">sanketh0731@gmail.com</a></p>
+<h2><img src="./assets/gamepad.svg" width="28" alt=""> GitHub activity</h2>
+
+<a href="https://sanketh-ai.vercel.app/snake"><img src="https://sanketh-ai.vercel.app/api/github.svg" width="100%" alt="My GitHub stats and contribution calendar for the last year. Play Snake on the chart."></a>
+
+<p align="center"><a href="https://sanketh-ai.vercel.app/snake">Play Snake</a> · <a href="https://github.com/Sankethhhhhhh?tab=repositories">All repositories ↗</a> · <a href="mailto:sanketh0731@gmail.com">sanketh0731@gmail.com</a></p>
 
 <img src="./assets/night.svg" width="100%" alt="">
