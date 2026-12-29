@@ -1,93 +1,65 @@
-# Sanketh · AI/ML Engineer in Training
+<a href="https://sanketh-ai.vercel.app/"><img src="./assets/sanketh.png" width="100%" alt="Sanketh S — AI/ML and full-stack development. View my portfolio."></a>
 
-> Building production-minded machine learning systems — not just notebooks.
+<p align="center">
+  <a href="https://sanketh-ai.vercel.app/"><img src="./assets/portfolio.svg" width="136" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sanketh-ai/"><img src="./assets/linkedin.svg" width="136" alt="LinkedIn"></a>
+  <a href="https://sanketh-ai.vercel.app/resume/RESUME_V3.pdf"><img src="./assets/resume.svg" width="136" alt="Résumé (PDF)"></a>
+  <a href="mailto:sanketh0731@gmail.com"><img src="./assets/email.svg" width="136" alt="Email Sanketh"></a>
+</p>
 
----
+<p align="center">
+  I'm an AI/ML student in India building search systems, ranking models, and developer tools.<br>
+  Open to <strong>frontend and full-stack roles</strong>.
+</p>
 
-## 👨‍💻 About Me
+<h2><img src="./assets/folder.svg" width="26" alt=""> Selected projects</h2>
 
-I’m an AIML student focused on engineering depth over surface-level experimentation.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sankethhhhhhh/CyberSentinel">
+        <img src="./assets/cybersentinel.svg" width="100%" alt="">
+        <strong>CyberSentinel</strong>
+      </a>
+      <p>Flags phishing in links, text messages, and QR codes with one API.<br>
+      <sub>XGBoost · FastAPI · React</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sankethhhhhhh/fashion-product-retrieval-system">
+        <img src="./assets/fashion.svg" width="100%" alt="">
+        <strong>Fashion Search</strong>
+      </a>
+      <p>Finds similar items in a catalog of 6,000 products using a photo or a text query.<br>
+      <sub>PyTorch · CLIP · FAISS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sankethhhhhhh/redrob">
+        <img src="./assets/redrob.svg" width="100%" alt="">
+        <strong>Redrob</strong>
+      </a>
+      <p>Ranked about 100,000 profiles offline and explained the top 100 matches.<br>
+      <sub>Python · pandas · NumPy</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Sankethhhhhhh/Repodoctor">
+        <img src="./assets/repodoctor.svg" width="100%" alt="">
+        <strong>RepoDoctor</strong>
+      </a>
+      <p>Checks GitHub repos for missing tests, documentation, and CI workflows.<br>
+      <sub>TypeScript · FastAPI · PostgreSQL</sub></p>
+    </td>
+  </tr>
+</table>
 
-My work sits at the intersection of:
+<h2><img src="./assets/toolbox.svg" width="26" alt=""> Toolkit</h2>
 
-- **Machine Learning**
-- **Core Computer Science fundamentals**
-- **Backend and workflow systems**
+<p align="center">
+  <img src="./assets/ml.svg" width="398" alt="Python, PyTorch, scikit-learn, NumPy, pandas">
+  <img src="./assets/web.svg" width="398" alt="React, TypeScript, FastAPI, PostgreSQL, Docker">
+</p>
 
-I prioritize structured, scalable code and understanding how systems behave in real environments — not just completing assignments.
+<p align="center"><a href="https://github.com/Sankethhhhhhh?tab=repositories">All repositories ↗</a> · <a href="mailto:sanketh0731@gmail.com">sanketh0731@gmail.com</a></p>
 
-Consistency drives my growth. The same discipline I apply in training reflects in debugging, refactoring, and iterative improvement.
-
----
-
-## 🚀 What I’m Actively Building
-
-### 🧠 Algorithmic Strength
-Solving DSA problems consistently to strengthen:
-- Data Structures
-- Recursion
-- Dynamic Programming
-- Graph algorithms
-- Time & Space Complexity analysis
-
-### 🤖 End-to-End ML Projects
-Designing complete pipelines:
-- Data preprocessing  
-- Feature engineering  
-- Model training & evaluation  
-- Clean project structuring for deployment readiness  
-
-### ⚙️ Workflow & Backend Systems
-Working with:
-- REST concepts  
-- Python-based services  
-- Automation pipelines  
-- Apache Airflow workflows  
-- Docker fundamentals  
-
-### 🏗 System Design Foundations
-Studying:
-- Distributed systems basics  
-- Scalability patterns  
-- Architectural trade-offs  
-- Thinking beyond single-function implementations  
-
----
-
-## 🛠 Technical Focus
-
-| Area | Tools & Concepts |
-|------|------------------|
-| **Machine Learning** | Python, NumPy, Pandas, scikit-learn |
-| **ML Engineering** | Feature engineering, preprocessing, evaluation metrics |
-| **Backend & APIs** | REST principles, service structuring |
-| **Workflow Orchestration** | Apache Airflow, Docker |
-| **DSA** | Trees, Graphs, Recursion, DP, Sorting |
-| **Dev Practices** | Git, modular code, clean architecture principles |
-
----
-
-## 🧩 Engineering Principles
-
-- Write code that is readable before it is clever  
-- Understand complexity before optimizing  
-- Treat projects like products — not submissions  
-- Prefer clarity over hype  
-
----
-
-## 📈 Current Direction
-
-- Strengthening ML fundamentals with production awareness  
-- Improving system design intuition    
-
----
-
-## 📫 Connect
-
-- **LinkedIn:** https://www.linkedin.com/in/sanketh-s-57a152293/
-- **Email:** sanketh0731@gmail.com
-
----
-
-_Always building. Always refining._
+<img src="./assets/night.svg" width="100%" alt="">
